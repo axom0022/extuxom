@@ -1,21 +1,39 @@
-MIT License
+Copyright (c) [Year] [Name]. All Rights Reserved.
+Official Source : [Link to Repository, Website, or Social Media]
 
-Copyright (c) 2026 Axom
+1. Definitions
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+- "The Work" refers to the original creative, digital, or physical asset(s) provided under this license, including all associated files, code, designs, text, or media.
+- "Licensor" refers to the original creator and copyright holder, [Name].
+- "Licensee" refers to any individual or entity accessing, downloading, using, or modifying the Work.
+- "Derivative Work" refers to any work based upon or incorporating the Work, such as a remix, transformation, adaptation, or modification.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Grant of Rights
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Subject to strict compliance with all terms and conditions of this License, the Licensor grants the Licensee a non-exclusive, worldwide, revocable license to:
+- Access and Use: View, download, and use the Work for personal or internal evaluation purposes.
+- Modify and Adapt: Alter, remix, transform, and build upon the Work to create Derivative Works, strictly provided that full attribution is maintained as outlined in Section 4.
+
+3. Prohibited Actions
+
+The Licensee is strictly prohibited from engaging in any of the following actions:
+- No Theft or Plagiarism: The Licensee shall not claim authorship, ownership, or copyright over the original Work or the unmodified portions of any Derivative Work.
+- No Commercial Exploitation: The Licensee may not sell, rent, lease, sublicense, or monetize the original Work or any Derivative Work for commercial gain without obtaining a separate commercial license from the Licensor.
+- embedded within the Work.
+
+4. Mandatory Attribution Requirements
+
+Any public display, distribution, or deployment of a Derivative Work must include clear, prominent, and easily accessible credit to the Licensor. Proper attribution requires all of the following:
+1. Creator Name: Explicit mention of [Name] as the original creator.
+2. Source Link (If Provided): A direct link or reference to [Link to Repository, Website, or Social Media], if listed above, may not upload it if it's not a github respiratory but if is a respiratory then it is a MUST.
+3. Modification Notice: A clear statement indicating that the original Work has been modified (e.g., "Based on original work by [Name], modified by [Licensee Name]").
+4. License Retention: Inclusion of a copy of this License alongside the Derivative Work.
+
+5. Termination & Enforcement
+
+- Automatic Termination: Any breach of the terms in Sections 3 or 4 will result in the immediate and automatic termination of all rights granted under this License. Upon termination, the Licensee must immediately cease all use and destroy all copies of the Work and any Derivative Works.
+- Legal Remedies: Unauthorized use, theft, or failure to provide proper attribution constitutes copyright infringement. The Licensor reserves the right to pursue DMCA takedowns, injunctive relief, and legal damages to the fullest extent permitted by applicable copyright law.
+
+6. Disclaimer of Warranty & Limitation of Liability
+
+THE WORK IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
